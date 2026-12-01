@@ -1,0 +1,237 @@
+{
+  "version": "1.0.0",
+  "apps": [
+    {
+      "id": "chrome",
+      "name": "Google Chrome",
+      "category": "Browser",
+      "winget": "Google.Chrome",
+      "brew": "google-chrome",
+      "flatpak": "com.google.Chrome",
+      "configPaths": {
+        "win32": "%LOCALAPPDATA%/Google/Chrome/User Data/Default/Bookmarks",
+        "darwin": "~/Library/Application Support/Google/Chrome/Default/Bookmarks",
+        "linux": "~/.config/google-chrome/Default/Bookmarks"
+      }
+    },
+    {
+      "id": "firefox",
+      "name": "Mozilla Firefox",
+      "category": "Browser",
+      "winget": "Mozilla.Firefox",
+      "brew": "firefox",
+      "flatpak": "org.mozilla.firefox",
+      "configPaths": {
+        "win32": "%APPDATA%/Mozilla/Firefox/Profiles",
+        "darwin": "~/Library/Application Support/Firefox/Profiles",
+        "linux": "~/.mozilla/firefox"
+      }
+    },
+    {
+      "id": "edge",
+      "name": "Microsoft Edge",
+      "category": "Browser",
+      "winget": "Microsoft.Edge",
+      "brew": "microsoft-edge",
+      "flatpak": "com.microsoft.Edge",
+      "configPaths": {
+        "win32": "%LOCALAPPDATA%/Microsoft/Edge/User Data/Default/Bookmarks",
+        "darwin": "~/Library/Application Support/Microsoft Edge/Default/Bookmarks",
+        "linux": "~/.config/microsoft-edge/Default/Bookmarks"
+      }
+    },
+    {
+      "id": "zen",
+      "name": "Zen Browser",
+      "category": "Browser",
+      "winget": "Zen-Team.Zen-Browser",
+      "brew": "zen-browser",
+      "flatpak": "app.zen_browser.zen",
+      "configPaths": {
+        "win32": "%APPDATA%/zen/Profiles",
+        "darwin": "~/Library/Application Support/zen/Profiles",
+        "linux": "~/.zen"
+      }
+    },
+    {
+      "id": "vscode",
+      "name": "Visual Studio Code",
+      "category": "Developer Tools",
+      "winget": "Microsoft.VisualStudioCode",
+      "brew": "visual-studio-code",
+      "flatpak": "com.visualstudio.code",
+      "configPaths": {
+        "win32": "%APPDATA%/Code/User/settings.json",
+        "darwin": "~/Library/Application Support/Code/User/settings.json",
+        "linux": "~/.config/Code/User/settings.json"
+      }
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "category": "Developer Tools",
+      "winget": "Git.Git",
+      "brew": "git",
+      "flatpak": "git",
+      "configPaths": {
+        "win32": "~/.gitconfig",
+        "darwin": "~/.gitconfig",
+        "linux": "~/.gitconfig"
+      }
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js LTS",
+      "category": "Developer Tools",
+      "winget": "OpenJS.NodeJS.LTS",
+      "brew": "node",
+      "flatpak": "nodejs"
+    },
+    {
+      "id": "python",
+      "name": "Python 3",
+      "category": "Developer Tools",
+      "winget": "Python.Python.3.12",
+      "brew": "python@3.12",
+      "flatpak": "python3"
+    },
+    {
+      "id": "docker",
+      "name": "Docker Desktop",
+      "category": "Developer Tools",
+      "winget": "Docker.DockerDesktop",
+      "brew": "docker",
+      "flatpak": "docker-desktop"
+    },
+    {
+      "id": "vlc",
+      "name": "VLC Media Player",
+      "category": "Media",
+      "winget": "VideoLAN.VLC",
+      "brew": "vlc",
+      "flatpak": "org.videolan.VLC",
+      "configPaths": {
+        "win32": "%APPDATA%/vlc/vlcrc",
+        "darwin": "~/Library/Preferences/org.videolan.vlc/vlcrc",
+        "linux": "~/.config/vlc/vlcrc"
+      }
+    },
+    {
+      "id": "obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "winget": "OBSProject.OBSStudio",
+      "brew": "obs",
+      "flatpak": "com.obsproject.Studio",
+      "configPaths": {
+        "win32": "%APPDATA%/obs-studio/basic",
+        "darwin": "~/Library/Application Support/obs-studio/basic",
+        "linux": "~/.config/obs-studio/basic"
+      }
+    },
+    {
+      "id": "gimp",
+      "name": "GIMP",
+      "category": "Media",
+      "winget": "GIMP.GIMP",
+      "brew": "gimp",
+      "flatpak": "org.gimp.GIMP"
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "category": "Media",
+      "winget": "BlenderFoundation.Blender",
+      "brew": "blender",
+      "flatpak": "org.blender.Blender"
+    },
+    {
+      "id": "libreoffice",
+      "name": "LibreOffice",
+      "category": "Productivity",
+      "winget": "TheDocumentFoundation.LibreOffice",
+      "brew": "libreoffice",
+      "flatpak": "org.libreoffice.LibreOffice"
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "category": "Productivity",
+      "winget": "Obsidian.Obsidian",
+      "brew": "obsidian",
+      "flatpak": "md.obsidian.Obsidian"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "category": "Productivity",
+      "winget": "Notion.Notion",
+      "brew": "notion",
+      "flatpak": "com.notion.Notion"
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "category": "Communication",
+      "winget": "Discord.Discord",
+      "brew": "discord",
+      "flatpak": "com.discordapp.Discord"
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "category": "Communication",
+      "winget": "SlackTechnologies.Slack",
+      "brew": "slack",
+      "flatpak": "com.slack.Slack"
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom Workplace",
+      "category": "Communication",
+      "winget": "Zoom.Zoom",
+      "brew": "zoom",
+      "flatpak": "us.zoom.Zoom"
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "category": "Media",
+      "winget": "Spotify.Spotify",
+      "brew": "spotify",
+      "flatpak": "com.spotify.Client"
+    },
+    {
+      "id": "7zip",
+      "name": "7-Zip / Keka",
+      "category": "Utilities",
+      "winget": "7zip.7zip",
+      "brew": "keka",
+      "flatpak": "org.peazip.PeaZip"
+    },
+    {
+      "id": "notepadpp",
+      "name": "Notepad++ / Sublime Text",
+      "category": "Utilities",
+      "winget": "Notepad++.Notepad++",
+      "brew": "sublime-text",
+      "flatpak": "com.sublimetext.three"
+    },
+    {
+      "id": "powertoys",
+      "name": "PowerToys / Raycast",
+      "category": "Utilities",
+      "winget": "Microsoft.PowerToys",
+      "brew": "raycast",
+      "flatpak": "com.ulduzsoft.Birdtray"
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "category": "Developer Tools",
+      "winget": "Postman.Postman",
+      "brew": "postman",
+      "flatpak": "com.getpostman.Postman"
+    }
+  ]
+}

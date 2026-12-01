@@ -1,0 +1,11 @@
+node_modules/
+dist-renderer/
+dist-electron/
+dist/*.yml
+dist/*.blockmap
+dist/win-unpacked/
+dist/mac*/
+dist/linux-unpacked/
+*.log
+.DS_Store
+Thumbs.db
