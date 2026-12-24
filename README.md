@@ -97,3 +97,7 @@ npm run dist:win
 ## License
 
 MIT © 2026 [dor2500](https://github.com/dor2500)
+
+## תנאי שימוש ופרטיות | Terms and Privacy
+
+[תנאי שימוש | Terms of Use](TERMS.md) · [מדיניות פרטיות | Privacy Policy](PRIVACY.md)
